@@ -1,0 +1,85 @@
+# .gitignore para proyecto .NET / Visual Studio / Razor Pages
+# Generado según prácticas comunes: ignora bin/obj, archivos de usuario, caches, paquetes y artefactos de publicación
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+out/
+artifacts/
+
+# VS and related
+.vs/
+*.suo
+*.user
+*.userosscache
+*.userprefs
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+*.sln.iml
+
+# NuGet
+packages/
+*.nupkg
+.nuget/
+
+# Dotnet publish
+publish/
+*.Publish.xml
+
+# ASP.NET runtime files and IIS Express
+IISExpress/*
+wwwroot/lib/
+
+# Node
+node_modules/
+
+# Logs, databases and temporary files
+*.log
+*.tlog
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Database files
+*.mdf
+*.ldf
+*.sqlite
+*.db
+
+# User secrets (if accidentally stored locally)
+secrets.json
+
+# Certificates
+*.pfx
+*.p12
+*.cer
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# JetBrains Rider caches
+/.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Mono
+*.pidb
+
+# Generated code
+Generated/
+
+# Ignore publish output folders commonly used by CI
+/publish
+
+# Ignore JetBrains Rider workspace files
+*.sln.iml
